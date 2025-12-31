@@ -3,7 +3,7 @@ const Certifications = () => {
     {
       name: "Certified Scrum Master",
       issuer: "Scrum Alliance",
-      year: "2023 – 2024"
+      year: "2023 – 2025"
     },
     {
       name: "Foundations of Project Management",
